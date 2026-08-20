@@ -41,19 +41,21 @@ export default function Footer() {
                 width: '36px',
                 height: '36px',
                 borderRadius: '50%',
-                background: 'rgba(22, 24, 35, 0.8)',
-                border: '1px solid rgba(62, 237, 231, 0.3)',
-                color: '#E0F8F7',
-                transition: 'border-color 0.3s ease, color 0.3s ease, transform 0.3s ease',
+                background: 'rgba(24, 5, 5, 0.85)',
+                border: '1px solid rgba(254, 155, 8, 0.35)',
+                color: '#FFEFE6',
+                transition: 'border-color 0.3s ease, color 0.3s ease, transform 0.3s ease, background 0.3s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = '#3EEDE7';
+                e.currentTarget.style.borderColor = '#FE9B08';
                 e.currentTarget.style.color = '#FFFFFF';
+                e.currentTarget.style.background = 'rgba(255, 12, 12, 0.25)';
                 e.currentTarget.style.transform = 'translateY(-2px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = 'rgba(62, 237, 231, 0.3)';
-                e.currentTarget.style.color = '#E0F8F7';
+                e.currentTarget.style.borderColor = 'rgba(254, 155, 8, 0.35)';
+                e.currentTarget.style.color = '#FFEFE6';
+                e.currentTarget.style.background = 'rgba(24, 5, 5, 0.85)';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >

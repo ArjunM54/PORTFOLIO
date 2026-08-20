@@ -206,13 +206,13 @@ export default function Hero() {
           </h3>
 
           <div ref={descRef} className="hero-description" style={{ marginTop: '16px' }}>
-            <p style={{ fontSize: '1.15rem', color: '#E0F8F7', marginBottom: '8px' }}>
+            <p style={{ fontSize: '1.15rem', color: '#FFEFE6', marginBottom: '8px' }}>
               I&apos;m a developer focused on <strong style={{ color: '#FFFFFF' }}>web development, AI, and digital products</strong>.
             </p>
-            <p style={{ fontSize: '1.05rem', color: '#E0F8F7', opacity: 0.9, marginBottom: '16px' }}>
+            <p style={{ fontSize: '1.05rem', color: '#FFEFE6', opacity: 0.9, marginBottom: '16px' }}>
               I turn ideas into modern, functional, and engaging experiences — from concept to code.
             </p>
-            <p style={{ fontSize: '1.15rem', fontWeight: 700, color: '#3EEDE7', letterSpacing: '1px' }}>
+            <p style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FE9B08', letterSpacing: '1px' }}>
               Build. Experiment. Evolve.
             </p>
           </div>
@@ -226,13 +226,6 @@ export default function Hero() {
                 onClick={handleScrollToProjects}
               >
                 VIEW MY WORK
-              </a>
-              <a 
-                ref={btn2Ref} 
-                href="#resume" 
-                className="magnetic-btn"
-              >
-                DOWNLOAD RESUME
               </a>
             </div>
             

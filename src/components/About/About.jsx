@@ -120,7 +120,7 @@ export default function About() {
     if (leftCardGlowRef.current) {
       gsap.to(leftCardGlowRef.current, {
         opacity: 1,
-        background: `radial-gradient(400px circle at ${x}px ${y}px, rgba(62, 237, 231, 0.35), transparent 80%)`,
+        background: `radial-gradient(400px circle at ${x}px ${y}px, rgba(254, 155, 8, 0.35), transparent 80%)`,
         duration: 0.2,
       });
     }
@@ -178,7 +178,7 @@ export default function About() {
     if (rightCardGlowRef.current) {
       gsap.to(rightCardGlowRef.current, {
         opacity: 1,
-        background: `radial-gradient(400px circle at ${x}px ${y}px, rgba(62, 237, 231, 0.35), transparent 80%)`,
+        background: `radial-gradient(400px circle at ${x}px ${y}px, rgba(254, 155, 8, 0.35), transparent 80%)`,
         duration: 0.2,
       });
     }
@@ -239,9 +239,9 @@ export default function About() {
                   position: 'relative',
                   padding: '36px',
                   borderRadius: '32px',
-                  background: 'rgba(22, 24, 35, 0.75)',
-                  border: '1px solid rgba(62, 237, 231, 0.35)',
-                  boxShadow: '0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(62, 237, 231, 0.15)',
+                  background: 'rgba(24, 5, 5, 0.85)',
+                  border: '1px solid rgba(254, 155, 8, 0.35)',
+                  boxShadow: '0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(254, 155, 8, 0.15)',
                   transformStyle: 'preserve-3d',
                   transformOrigin: 'center center',
                   willChange: 'transform',
@@ -265,19 +265,19 @@ export default function About() {
                     About Me
                   </h2>
 
-                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#E0F8F7' }}>
+                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
                     I&apos;m a Computer Science student and developer who enjoys turning ideas into real digital products.
                   </p>
 
-                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#E0F8F7' }}>
+                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
                     I build modern web applications, AI-powered solutions, and interactive digital experiences with a focus on clean design, useful technology, and smooth user experiences.
                   </p>
 
-                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#E0F8F7' }}>
-                    I&apos;m constantly exploring new technologies, experimenting with ideas, and learning by building. From developing AI applications to creating websites and solving real-world problems, I enjoy taking an idea from <strong style={{ color: '#3EEDE7' }}>concept → code → product</strong>.
+                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
+                    I&apos;m constantly exploring new technologies, experimenting with ideas, and learning by building. From developing AI applications to creating websites and solving real-world problems, I enjoy taking an idea from <strong style={{ color: '#FE9B08' }}>concept → code → product</strong>.
                   </p>
 
-                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginTop: '20px', color: '#E0F8F7', fontStyle: 'italic' }}>
+                  <p style={{ fontSize: '15px', lineHeight: 1.7, marginTop: '20px', color: '#FFEFE6', fontStyle: 'italic' }}>
                     For me, development isn&apos;t just about writing code — it&apos;s about <strong style={{ color: '#FFFFFF' }}>building something that matters.</strong>
                   </p>
                 </div>
@@ -306,9 +306,9 @@ export default function About() {
                   position: 'relative',
                   padding: '36px',
                   borderRadius: '32px',
-                  background: 'rgba(22, 24, 35, 0.75)',
-                  border: '1px solid rgba(62, 237, 231, 0.35)',
-                  boxShadow: '0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(62, 237, 231, 0.15)',
+                  background: 'rgba(24, 5, 5, 0.85)',
+                  border: '1px solid rgba(254, 155, 8, 0.35)',
+                  boxShadow: '0 15px 35px rgba(0, 0, 0, 0.6), 0 0 20px rgba(254, 155, 8, 0.15)',
                   transformStyle: 'preserve-3d',
                   transformOrigin: 'center center',
                   willChange: 'transform',
@@ -331,11 +331,11 @@ export default function About() {
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
                       <div className="resume-icon-badge" style={{ width: '56px', height: '56px' }}>
-                        <User size={28} style={{ color: '#3EEDE7' }} />
+                        <User size={28} style={{ color: '#FE9B08' }} />
                       </div>
                       <div>
                         <h3 className="text-gradient" style={{ fontSize: '24px', fontWeight: 700 }}>ARJUN M</h3>
-                        <p style={{ fontSize: '13px', color: '#E0F8F7', margin: 0, marginTop: '2px', opacity: 0.9 }}>BE Computer Science Student & AI Engineer</p>
+                        <p style={{ fontSize: '13px', color: '#FFEFE6', margin: 0, marginTop: '2px', opacity: 0.9 }}>BE Computer Science Student & AI Engineer</p>
                       </div>
                     </div>
                     <span className="tag-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '6px 12px' }}>
@@ -345,23 +345,23 @@ export default function About() {
                   </div>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', marginTop: '24px' }}>
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(62, 237, 231, 0.25)' }}>
-                      <div style={{ fontSize: '12px', color: '#E0F8F7', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Globe size={14} style={{ color: '#3EEDE7' }} /> Location
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)' }}>
+                      <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
+                        <Globe size={14} style={{ color: '#FE9B08' }} /> Location
                       </div>
                       <div style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>India</div>
                     </div>
 
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(62, 237, 231, 0.25)' }}>
-                      <div style={{ fontSize: '12px', color: '#E0F8F7', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Cpu size={14} style={{ color: '#3EEDE7' }} /> Focus
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)' }}>
+                      <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
+                        <Cpu size={14} style={{ color: '#FE9B08' }} /> Focus
                       </div>
                       <div style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>AI & Machine Learning</div>
                     </div>
 
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(62, 237, 231, 0.25)', gridColumn: 'span 2' }}>
-                      <div style={{ fontSize: '12px', color: '#E0F8F7', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Code2 size={14} style={{ color: '#3EEDE7' }} /> Core Stack
+                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)', gridColumn: 'span 2' }}>
+                      <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
+                        <Code2 size={14} style={{ color: '#FE9B08' }} /> Core Stack
                       </div>
                       <div style={{ fontSize: '14px', fontWeight: 500, color: '#FFFFFF', marginTop: '6px' }}>
                         Python • React • Machine Learning • Web Development • Data Systems

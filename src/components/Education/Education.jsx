@@ -84,7 +84,7 @@ export default function Education() {
         {/* Section Header */}
         <div className="education-header-wrap" style={{ textAlign: 'center', marginBottom: '60px' }}>
           <span className="tag-pill" style={{ marginBottom: '14px', padding: '6px 18px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-            <GraduationCap size={16} style={{ color: '#3EEDE7' }} />
+            <GraduationCap size={16} style={{ color: '#FE9B08' }} />
             ACADEMIC ROADMAP
           </span>
           <h2 className="section-title text-gradient" style={{ fontSize: 'clamp(2rem, 3.5vw + 1rem, 3.2rem)', fontWeight: 700 }}>
@@ -108,8 +108,8 @@ export default function Education() {
                 style={{
                   padding: '32px 36px',
                   borderRadius: '24px',
-                  background: 'rgba(22, 24, 35, 0.85)',
-                  border: '1px solid rgba(62, 237, 231, 0.3)',
+                  background: 'rgba(24, 5, 5, 0.85)',
+                  border: '1px solid rgba(254, 155, 8, 0.35)',
                   boxShadow: '0 12px 35px rgba(0, 0, 0, 0.6)',
                   willChange: 'opacity, transform',
                 }}
@@ -117,10 +117,10 @@ export default function Education() {
                 <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px', marginBottom: '14px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                     <div className="resume-icon-badge" style={{ width: '40px', height: '40px', margin: 0 }}>
-                      <IconComp size={20} style={{ color: '#3EEDE7' }} />
+                      <IconComp size={20} style={{ color: '#FE9B08' }} />
                     </div>
                     <div>
-                      <span style={{ fontSize: '12px', fontWeight: 700, color: '#3EEDE7', letterSpacing: '1px' }}>
+                      <span style={{ fontSize: '12px', fontWeight: 700, color: '#FE9B08', letterSpacing: '1px' }}>
                         {item.milestone}
                       </span>
                       <h3 style={{ fontSize: 'clamp(1.15rem, 1.8vw, 1.5rem)', fontWeight: 700, color: '#FFFFFF', margin: 0 }}>
@@ -131,13 +131,13 @@ export default function Education() {
 
                   <div>
                     <span className="tag-pill" style={{ fontSize: '12px', padding: '4px 12px', display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
-                      <CheckCircle size={13} style={{ color: '#3EEDE7' }} />
+                      <CheckCircle size={13} style={{ color: '#FE9B08' }} />
                       {item.status}
                     </span>
                   </div>
                 </div>
 
-                <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#3EEDE7', marginBottom: '6px' }}>
+                <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#FE9B08', marginBottom: '6px' }}>
                   {item.subtitle}
                 </h4>
 
@@ -146,7 +146,7 @@ export default function Education() {
                   {item.institution}
                 </div>
 
-                <p style={{ fontSize: '14px', lineHeight: 1.65, color: '#E0F8F7', opacity: 0.9, marginBottom: '18px' }}>
+                <p style={{ fontSize: '14px', lineHeight: 1.65, color: '#FFEFE6', opacity: 0.9, marginBottom: '18px' }}>
                   {item.description}
                 </p>
 
@@ -160,8 +160,8 @@ export default function Education() {
                         padding: '4px 12px',
                         borderRadius: '12px',
                         background: 'rgba(255, 255, 255, 0.03)',
-                        border: '1px solid rgba(62, 237, 231, 0.2)',
-                        color: '#E0F8F7',
+                        border: '1px solid rgba(254, 155, 8, 0.25)',
+                        color: '#FFEFE6',
                       }}
                     >
                       {h}

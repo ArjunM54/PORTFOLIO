@@ -88,7 +88,7 @@ export default function Journey() {
         {/* Section Header */}
         <div style={{ marginBottom: '60px', textAlign: 'center' }}>
           <span className="tag-pill" style={{ marginBottom: '14px', padding: '6px 18px', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-            <Milestone size={16} style={{ color: '#3EEDE7' }} />
+            <Milestone size={16} style={{ color: '#FE9B08' }} />
             CAREER & MILESTONE ROADMAP
           </span>
           <h2 className="section-title text-gradient" style={{ fontSize: 'clamp(2rem, 3.5vw + 1rem, 3.2rem)', fontWeight: 700 }}>
@@ -121,9 +121,9 @@ export default function Journey() {
                 style={{
                   padding: '32px',
                   borderRadius: '24px',
-                  background: 'rgba(22, 24, 35, 0.85)',
-                  border: '1px solid rgba(62, 237, 231, 0.25)',
-                  boxShadow: '0 12px 35px rgba(0, 0, 0, 0.5)',
+                  background: 'rgba(24, 5, 5, 0.85)',
+                  border: '1px solid rgba(254, 155, 8, 0.3)',
+                  boxShadow: '0 12px 35px rgba(0, 0, 0, 0.6)',
                   display: 'flex',
                   flexDirection: 'column',
                   justify: 'space-between',
@@ -141,7 +141,7 @@ export default function Journey() {
                     left: 0,
                     right: 0,
                     height: '3px',
-                    background: 'linear-gradient(90deg, #3EEDE7 0%, rgba(62, 237, 231, 0) 100%)',
+                    background: 'linear-gradient(90deg, #FE9B08 0%, #FF0C0C 100%)',
                   }}
                 />
 
@@ -153,8 +153,8 @@ export default function Journey() {
                         style={{ 
                           fontSize: '13px', 
                           fontWeight: 800, 
-                          color: '#3EEDE7', 
-                          background: 'rgba(62, 237, 231, 0.12)', 
+                          color: '#FE9B08', 
+                          background: 'rgba(254, 155, 8, 0.15)', 
                           padding: '4px 10px', 
                           borderRadius: '8px',
                           letterSpacing: '1px',
@@ -163,7 +163,7 @@ export default function Journey() {
                         STEP {item.step}
                       </span>
                       <div className="resume-icon-badge" style={{ width: '36px', height: '36px', margin: 0 }}>
-                        <IconComp size={18} style={{ color: '#3EEDE7' }} />
+                        <IconComp size={18} style={{ color: '#FE9B08' }} />
                       </div>
                     </div>
 
@@ -176,12 +176,12 @@ export default function Journey() {
                   <h3 style={{ fontSize: '1.25rem', fontWeight: 700, color: '#FFFFFF', marginBottom: '6px' }}>
                     {item.title}
                   </h3>
-                  <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#3EEDE7', marginBottom: '14px' }}>
+                  <h4 style={{ fontSize: '14px', fontWeight: 600, color: '#FE9B08', marginBottom: '14px' }}>
                     {item.subtitle}
                   </h4>
 
                   {/* Description */}
-                  <p style={{ fontSize: '14px', lineHeight: 1.6, color: '#E0F8F7', opacity: 0.9, marginBottom: '20px' }}>
+                  <p style={{ fontSize: '14px', lineHeight: 1.6, color: '#FFEFE6', opacity: 0.9, marginBottom: '20px' }}>
                     {item.description}
                   </p>
                 </div>
@@ -197,8 +197,8 @@ export default function Journey() {
                         padding: '4px 10px',
                         borderRadius: '10px',
                         background: 'rgba(255, 255, 255, 0.04)',
-                        border: '1px solid rgba(62, 237, 231, 0.2)',
-                        color: '#E0F8F7',
+                        border: '1px solid rgba(254, 155, 8, 0.25)',
+                        color: '#FFEFE6',
                       }}
                     >
                       {tag}
