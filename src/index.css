@@ -1793,13 +1793,31 @@ html.lenis, html.lenis body {
 .form-group input,
 .form-group textarea {
   width: 100%;
-  background: transparent;
+  background: transparent !important;
   border: none;
   outline: none;
   padding: 14px 0 10px 0;
-  color: #FFFFFF;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  caret-color: #FE9B08 !important;
   font-family: var(--font-body);
   font-size: 14px;
+}
+
+/* Fix browser autofill & typed text appearance */
+.form-group input:-webkit-autofill,
+.form-group input:-webkit-autofill:hover,
+.form-group input:-webkit-autofill:focus,
+.form-group input:-webkit-autofill:active,
+.form-group textarea:-webkit-autofill,
+.form-group textarea:-webkit-autofill:hover,
+.form-group textarea:-webkit-autofill:focus,
+.form-group textarea:-webkit-autofill:active {
+  -webkit-text-fill-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+  caret-color: #FE9B08 !important;
+  -webkit-box-shadow: 0 0 0px 1000px rgba(24, 5, 5, 0.95) inset !important;
+  transition: background-color 50000s ease-in-out 0s;
 }
 
 .form-group textarea {
@@ -2103,9 +2121,35 @@ html.lenis, html.lenis body {
     border-radius: 24px !important;
   }
 
+  .form-submit-wrap {
+    justify-content: center !important;
+    width: 100%;
+  }
+
+  .form-submit-wrap .magnetic-btn {
+    width: 100%;
+    max-width: 320px;
+  }
+
   /* Resume Glass Card Mobile */
   .resume-glass-card {
-    padding: 36px 20px !important;
+    padding: 32px 18px !important;
+    border-radius: 24px !important;
+  }
+
+  .resume-actions-wrap {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .resume-actions-wrap .magnetic-btn {
+    width: auto !important;
+    max-width: 220px !important;
+    padding: 10px 20px !important;
+    font-size: 12px !important;
+    letter-spacing: 0.5px;
     border-radius: 24px !important;
   }
 }
