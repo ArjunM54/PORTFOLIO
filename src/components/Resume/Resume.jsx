@@ -7,6 +7,8 @@ export default function Resume() {
   const btn1Ref = useMagnetic(0.35);
   const btn2Ref = useMagnetic(0.35);
 
+  const resumeUrl = `${import.meta.env.BASE_URL}Arjun_M_AI_Engineer_Resume.pdf`;
+
   return (
     <section id="resume" className="portfolio-section resume-section" ref={containerRef}>
       <div className="portfolio-container">
@@ -31,7 +33,7 @@ export default function Resume() {
           <div className="resume-actions-wrap">
             <a 
               ref={btn1Ref} 
-              href="/Arjun_M_AI_Engineer_Resume.pdf" 
+              href={resumeUrl} 
               target="_blank"
               rel="noopener noreferrer"
               className="magnetic-btn magnetic-btn-solid"
@@ -42,7 +44,7 @@ export default function Resume() {
             
             <a 
               ref={btn2Ref} 
-              href="/Arjun_M_AI_Engineer_Resume.pdf" 
+              href={resumeUrl} 
               download="Arjun_M_AI_Engineer_Resume.pdf"
               className="magnetic-btn"
             >
