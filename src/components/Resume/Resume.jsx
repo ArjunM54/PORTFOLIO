@@ -31,9 +31,10 @@ export default function Resume() {
           <div className="resume-actions-wrap">
             <a 
               ref={btn1Ref} 
-              href="#resume" 
+              href="/Arjun_M_AI_Engineer_Resume.pdf" 
+              target="_blank"
+              rel="noopener noreferrer"
               className="magnetic-btn magnetic-btn-solid"
-              onClick={(e) => e.preventDefault()}
             >
               <FileText size={16} style={{ marginRight: '8px' }} />
               VIEW RESUME
@@ -41,9 +42,9 @@ export default function Resume() {
             
             <a 
               ref={btn2Ref} 
-              href="#resume" 
+              href="/Arjun_M_AI_Engineer_Resume.pdf" 
+              download="Arjun_M_AI_Engineer_Resume.pdf"
               className="magnetic-btn"
-              onClick={(e) => e.preventDefault()}
             >
               <Download size={16} style={{ marginRight: '8px' }} />
               DOWNLOAD RESUME
