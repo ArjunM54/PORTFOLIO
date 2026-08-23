@@ -1,9 +1,12 @@
 import { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Sun, Moon, Atom } from 'lucide-react';
 import gsap from 'gsap';
 import { useMagnetic } from '../../hooks/useMagnetic';
+import { useTheme } from '../../hooks/useTheme';
+import { GithubIcon as Github, LinkedinIcon as Linkedin, InstagramIcon as Instagram } from '../Icons/SocialIcons';
 
 export default function Navbar() {
+  const { theme, toggleTheme } = useTheme();
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [isOpen, setIsOpen] = useState(false);
@@ -11,12 +14,14 @@ export default function Navbar() {
   const navItems = [
     { label: 'Home', href: '#home' },
     { label: 'About', href: '#about' },
-    { label: 'Education', href: '#education' },
     { label: 'Projects', href: '#projects' },
-    { label: 'Skills', href: '#skills' },
-    { label: 'Tools', href: '#toolkit' },
-    { label: 'Resume', href: '#resume' },
     { label: 'Contact', href: '#contact' },
+  ];
+
+  const socialLinks = [
+    { icon: <Linkedin size={18} />, href: 'https://www.linkedin.com/in/arjun-m-470940354?utm_source=share_via&utm_content=profile&utm_medium=member_android', label: 'LinkedIn' },
+    { icon: <Instagram size={18} />, href: 'https://www.instagram.com/arjun_ventures_?igsi=MWlmZGo4dXM3bWlsNA==', label: 'Instagram' },
+    { icon: <Github size={18} />, href: 'https://github.com/ArjunM54', label: 'GitHub' },
   ];
 
   const logoRef = useMagnetic(0.1);
@@ -94,36 +99,75 @@ export default function Navbar() {
 
   return (
     <nav className={`navbar-wrapper ${isScrolled ? 'scrolled' : ''}`}>
-      <div className="navbar-container glass-panel">
+      {/* Top Cosmic Horizon Arc Glow behind Navbar */}
+      <div className="navbar-cosmic-glow" />
+
+      <div className="navbar-container glass-panel navbar-ref-layout">
+        {/* Left Side: Animated Atom Icon + Logo */}
         <a
           ref={logoRef}
           href="#home"
-          className="navbar-logo"
+          className="navbar-logo navbar-logo-atom"
           onClick={(e) => handleNavClick(e, '#home')}
         >
-          ARJUN<span style={{ color: 'var(--color-accent-purple)' }}>.</span>M
+          <div className="atom-icon-wrap">
+            <Atom size={24} className="spinning-atom-icon" />
+          </div>
+          <span className="logo-text-wrap">
+            PORTFOLIO<span style={{ color: 'var(--color-accent-purple)' }}>.</span>
+          </span>
         </a>
 
-        {/* Desktop Links */}
-        <ul className="navbar-links">
-          {navItems.map((item) => {
-            const isItemActive = activeSection === item.href.slice(1);
-            return (
-              <li key={item.label} style={{ position: 'relative' }}>
-                <a
-                  href={item.href}
-                  className={`navbar-link-item ${isItemActive ? 'active' : ''}`}
-                  onClick={(e) => handleNavClick(e, item.href)}
-                >
-                  {item.label}
-                  {isItemActive && (
-                    <span className="navbar-link-indicator" />
-                  )}
-                </a>
-              </li>
-            );
-          })}
-        </ul>
+        {/* Center: Centered Floating Pill Navigation Links */}
+        <div className="navbar-center-pill">
+          <ul className="navbar-links">
+            {navItems.map((item) => {
+              const isItemActive = activeSection === item.href.slice(1);
+              return (
+                <li key={item.label} style={{ position: 'relative' }}>
+                  <a
+                    href={item.href}
+                    className={`navbar-link-item ${isItemActive ? 'active' : ''}`}
+                    onClick={(e) => handleNavClick(e, item.href)}
+                  >
+                    {item.label}
+                    {isItemActive && (
+                      <span className="navbar-link-indicator-capsule" />
+                    )}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+
+        {/* Right Side: Social Media Icons + Theme Toggle Button */}
+        <div className="navbar-right-actions">
+          <div className="navbar-social-row">
+            {socialLinks.map((link) => (
+              <a
+                key={link.label}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                className="navbar-social-badge"
+                title={link.label}
+              >
+                {link.icon}
+              </a>
+            ))}
+          </div>
+
+          {/* Theme Toggle Button (Desktop) */}
+          <button
+            className="theme-toggle-btn desktop-theme-btn"
+            onClick={toggleTheme}
+            aria-label="Toggle Theme"
+            title={`Switch to ${theme === 'dark' ? 'Light' : 'Dark'} Mode`}
+          >
+            {theme === 'dark' ? <Sun size={19} /> : <Moon size={19} />}
+          </button>
+        </div>
 
         {/* Mobile menu toggle */}
         <button
@@ -154,6 +198,15 @@ export default function Navbar() {
               {item.label}
             </a>
           ))}
+
+          <button
+            className="theme-toggle-btn"
+            onClick={toggleTheme}
+            style={{ marginTop: '20px', width: '50px', height: '50px' }}
+            aria-label="Toggle Theme"
+          >
+            {theme === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
+          </button>
         </div>
       )}
     </nav>

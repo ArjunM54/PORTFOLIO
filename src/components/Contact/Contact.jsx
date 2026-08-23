@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Send, CheckCircle } from 'lucide-react';
+import { Mail, Phone, Send, CheckCircle } from 'lucide-react';
 import { GithubIcon as Github, LinkedinIcon as Linkedin, InstagramIcon as Instagram } from '../Icons/SocialIcons';
 import gsap from 'gsap';
 import { useMagnetic } from '../../hooks/useMagnetic';
@@ -7,6 +7,7 @@ import { useMagnetic } from '../../hooks/useMagnetic';
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const [focusStates, setFocusStates] = useState({ name: false, email: false, subject: false, message: false });
 
   const btnRef = useMagnetic(0.35);
@@ -22,14 +23,17 @@ export default function Contact() {
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
+    if (errorMsg) setErrorMsg('');
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) {
-      alert('Please fill out the required fields.');
+    if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
+      setErrorMsg('Please fill in all required fields (Full Name, Email, and Message).');
       return;
     }
+
+    setErrorMsg('');
 
     // Wrap submission reveal in GSAP transitions
     gsap.to('.contact-form-content', {
@@ -58,11 +62,76 @@ export default function Contact() {
     <section id="contact" className="portfolio-section contact-section">
       <div className="portfolio-container">
         
-        <div style={{ marginBottom: '60px', textAlign: 'center' }}>
+        <div style={{ marginBottom: '40px', textAlign: 'center' }}>
           <h2 className="section-title text-gradient">LET&apos;S BUILD SOMETHING.</h2>
           <p className="section-subtitle" style={{ margin: '0 auto' }}>
             Have an idea, custom project request, or direct employment opportunity? I&apos;d love to connect.
           </p>
+        </div>
+
+        {/* Contact Info Direct Cards */}
+        <div className="contact-info-cards" style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '20px',
+          maxWidth: '820px',
+          margin: '0 auto 40px auto'
+        }}>
+          <a
+            href="mailto:arjunventures54@gmail.com"
+            className="contact-info-card glass-panel"
+            style={{
+              padding: '24px 28px',
+              borderRadius: '24px',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '18px',
+              background: 'rgba(24, 5, 5, 0.85)',
+              border: '1px solid rgba(254, 155, 8, 0.35)',
+              textDecoration: 'none',
+              transition: 'transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease'
+            }}
+          >
+            <div className="resume-icon-badge" style={{ width: '48px', height: '48px', margin: 0, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', background: 'rgba(254, 155, 8, 0.12)', border: '1px solid rgba(254, 155, 8, 0.4)' }}>
+              <Mail size={22} style={{ color: '#FE9B08' }} />
+            </div>
+            <div style={{ overflow: 'hidden' }}>
+              <span style={{ fontSize: '12px', fontWeight: 700, color: '#FE9B08', letterSpacing: '1px', display: 'block', marginBottom: '4px' }}>
+                EMAIL ME
+              </span>
+              <span style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', wordBreak: 'break-all', display: 'block' }}>
+                arjunventures54@gmail.com
+              </span>
+            </div>
+          </a>
+
+          <a
+            href="tel:+916383639118"
+            className="contact-info-card glass-panel"
+            style={{
+              padding: '24px 28px',
+              borderRadius: '24px',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '18px',
+              background: 'rgba(24, 5, 5, 0.85)',
+              border: '1px solid rgba(254, 155, 8, 0.35)',
+              textDecoration: 'none',
+              transition: 'transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease'
+            }}
+          >
+            <div className="resume-icon-badge" style={{ width: '48px', height: '48px', margin: 0, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '50%', background: 'rgba(254, 155, 8, 0.12)', border: '1px solid rgba(254, 155, 8, 0.4)' }}>
+              <Phone size={22} style={{ color: '#FE9B08' }} />
+            </div>
+            <div>
+              <span style={{ fontSize: '12px', fontWeight: 700, color: '#FE9B08', letterSpacing: '1px', display: 'block', marginBottom: '4px' }}>
+                CALL / WHATSAPP
+              </span>
+              <span style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', display: 'block' }}>
+                +91 6383639118
+              </span>
+            </div>
+          </a>
         </div>
 
         <div className="contact-layout-box glass-panel">
@@ -81,7 +150,26 @@ export default function Contact() {
             </div>
           ) : (
             /* Standard Interactive Form contents */
-            <form onSubmit={handleSubmit} className="contact-form-content">
+            <form onSubmit={handleSubmit} noValidate className="contact-form-content">
+              {errorMsg && (
+                <div style={{
+                  padding: '12px 18px',
+                  borderRadius: '12px',
+                  background: 'rgba(255, 12, 12, 0.15)',
+                  border: '1px solid rgba(255, 12, 12, 0.4)',
+                  color: '#FFEFE6',
+                  fontSize: '13.5px',
+                  fontWeight: 600,
+                  marginBottom: '24px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px'
+                }}>
+                  <span style={{ color: '#FF0C0C' }}>⚠️</span>
+                  {errorMsg}
+                </div>
+              )}
+
               <div className="form-double-col">
                 {/* Name */}
                 <div className={`form-group ${focusStates.name || formData.name ? 'label-active' : ''}`}>
@@ -90,7 +178,6 @@ export default function Contact() {
                     id="name"
                     name="name"
                     type="text"
-                    required
                     value={formData.name}
                     onChange={handleChange}
                     onFocus={() => handleFocus('name')}
@@ -106,7 +193,6 @@ export default function Contact() {
                     id="email"
                     name="email"
                     type="email"
-                    required
                     value={formData.email}
                     onChange={handleChange}
                     onFocus={() => handleFocus('email')}
@@ -132,12 +218,11 @@ export default function Contact() {
 
               {/* Message */}
               <div className={`form-group ${focusStates.message || formData.message ? 'label-active' : ''}`} style={{ marginTop: '28px' }}>
-                <label htmlFor="message">Message Payload <span style={{ color: 'var(--color-accent-purple)' }}>*</span></label>
+                <label htmlFor="message" style={{ whiteSpace: 'nowrap' }}>Message <span style={{ color: 'var(--color-accent-purple)' }}>*</span></label>
                 <textarea
                   id="message"
                   name="message"
-                  required
-                  rows={5}
+                  rows={1}
                   value={formData.message}
                   onChange={handleChange}
                   onFocus={() => handleFocus('message')}

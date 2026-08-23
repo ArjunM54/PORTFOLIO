@@ -328,42 +328,42 @@ export default function About() {
                 />
 
                 <div style={{ position: 'relative', zIndex: 3 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
-                      <div className="resume-icon-badge" style={{ width: '56px', height: '56px' }}>
-                        <User size={28} style={{ color: '#FE9B08' }} />
+                  <div className="about-profile-header" style={{ marginBottom: '24px' }}>
+                    <div className="about-profile-user">
+                      <div className="resume-icon-badge" style={{ width: '50px', height: '50px', flexShrink: 0, margin: 0 }}>
+                        <User size={26} style={{ color: '#FE9B08' }} />
                       </div>
                       <div>
-                        <h3 className="text-gradient" style={{ fontSize: '24px', fontWeight: 700 }}>ARJUN M</h3>
-                        <p style={{ fontSize: '13px', color: '#FFEFE6', margin: 0, marginTop: '2px', opacity: 0.9 }}>BE Computer Science Student & AI Engineer</p>
+                        <h3 className="text-gradient" style={{ fontSize: 'clamp(1.15rem, 2.2vw, 1.5rem)', fontWeight: 700, margin: 0, whiteSpace: 'nowrap' }}>ARJUN M</h3>
+                        <p style={{ fontSize: '12.5px', color: '#FFEFE6', margin: 0, marginTop: '2px', opacity: 0.9 }}>BE Computer Science Student & AI Engineer</p>
                       </div>
                     </div>
-                    <span className="tag-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '6px 12px' }}>
+                    <span className="tag-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '6px 12px', flexShrink: 0 }}>
                       <span className="badge-dot" style={{ width: '6px', height: '6px' }} />
                       Available
                     </span>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '16px', marginTop: '24px' }}>
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)' }}>
+                  <div className="about-details-grid" style={{ marginTop: '24px' }}>
+                    <div className="about-detail-item">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
                         <Globe size={14} style={{ color: '#FE9B08' }} /> Location
                       </div>
-                      <div style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>India</div>
+                      <div style={{ fontSize: '14.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>India</div>
                     </div>
 
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)' }}>
+                    <div className="about-detail-item">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
                         <Cpu size={14} style={{ color: '#FE9B08' }} /> Focus
                       </div>
-                      <div style={{ fontSize: '15px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>AI & Machine Learning</div>
+                      <div style={{ fontSize: '14.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>AI & Machine Learning</div>
                     </div>
 
-                    <div style={{ background: 'rgba(255, 255, 255, 0.03)', padding: '16px', borderRadius: '20px', border: '1px solid rgba(254, 155, 8, 0.25)', gridColumn: 'span 2' }}>
+                    <div className="about-detail-item about-detail-full">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
                         <Code2 size={14} style={{ color: '#FE9B08' }} /> Core Stack
                       </div>
-                      <div style={{ fontSize: '14px', fontWeight: 500, color: '#FFFFFF', marginTop: '6px' }}>
+                      <div style={{ fontSize: '13.5px', fontWeight: 500, color: '#FFFFFF', marginTop: '6px', lineHeight: 1.5 }}>
                         Python • React • Machine Learning • Web Development • Data Systems
                       </div>
                     </div>

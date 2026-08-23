@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
+import { Atom, Globe, Cpu, Code2 } from 'lucide-react';
 import { useMagnetic } from '../../hooks/useMagnetic';
 import profileImg from '../../assets/profile.jpg';
 import { GithubIcon as Github, LinkedinIcon as Linkedin, InstagramIcon as Instagram } from '../Icons/SocialIcons';
@@ -229,8 +230,8 @@ export default function Hero() {
               </a>
             </div>
             
-            {/* Social Media Connections */}
-            <div className="hero-social-links" style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
+            {/* Social Media Connections (Visible only on mobile screens) */}
+            <div className="hero-social-links">
               <a
                 href="https://github.com/ArjunM54"
                 target="_blank"
@@ -265,13 +266,56 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right-Side Circular Profile Avatar with Glowing Cyan Neon Ring */}
-        <div ref={avatarRef} className="hero-avatar-wrapper">
-          <div className="avatar-halo-bg" />
-          <div className="avatar-glow-ring">
-            <div className="avatar-image-container">
-              <img src={profileImg} alt="Arjun M" className="hero-avatar-img" />
-              <div className="avatar-dark-vignette" />
+        {/* Right-Side 3D Spinning Tech Orbit Sphere & Avatar Visual */}
+        <div ref={avatarRef} className="hero-avatar-wrapper hero-3d-orbit-wrapper">
+          {/* Ambient Cosmic Core Background Glow */}
+          <div className="orbit-core-glow" />
+
+          {/* Concentric 3D Spinning Orbital Rings with Tech Badges */}
+          <div className="orbit-3d-system">
+            {/* Inner Orbital Ring 1 */}
+            <div className="orbit-ring-3d ring-3d-1">
+              <div className="orbit-badge-node badge-node-1" title="React">
+                <Atom size={20} style={{ color: '#61DAFB' }} />
+              </div>
+              <div className="orbit-badge-node badge-node-2" title="JavaScript">
+                <span style={{ fontWeight: 800, color: '#F7DF1E', fontSize: '13px' }}>JS</span>
+              </div>
+              <div className="orbit-badge-node badge-node-3" title="Python">
+                <Code2 size={18} style={{ color: '#3776AB' }} />
+              </div>
+            </div>
+
+            {/* Middle Orbital Ring 2 */}
+            <div className="orbit-ring-3d ring-3d-2">
+              <div className="orbit-badge-node badge-node-4" title="TypeScript">
+                <span style={{ fontWeight: 800, color: '#3178C6', fontSize: '13px' }}>TS</span>
+              </div>
+              <div className="orbit-badge-node badge-node-5" title="AI & ML">
+                <Cpu size={20} style={{ color: '#FE9B08' }} />
+              </div>
+              <div className="orbit-badge-node badge-node-6" title="GitHub">
+                <Github size={19} style={{ color: '#FFFFFF' }} />
+              </div>
+            </div>
+
+            {/* Outer Orbital Ring 3 */}
+            <div className="orbit-ring-3d ring-3d-3">
+              <div className="orbit-badge-node badge-node-7" title="AWS">
+                <span style={{ fontWeight: 800, color: '#FF9900', fontSize: '11px' }}>AWS</span>
+              </div>
+              <div className="orbit-badge-node badge-node-8" title="Web Dev">
+                <Globe size={19} style={{ color: '#FF0C0C' }} />
+              </div>
+            </div>
+
+            {/* Central Glowing Avatar Core */}
+            <div className="avatar-halo-bg" />
+            <div className="avatar-glow-ring">
+              <div className="avatar-image-container">
+                <img src={profileImg} alt="Arjun M" className="hero-avatar-img" />
+                <div className="avatar-dark-vignette" />
+              </div>
             </div>
           </div>
         </div>

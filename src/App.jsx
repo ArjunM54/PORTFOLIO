@@ -1,14 +1,14 @@
-import { useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 
 // Import Components
+import Loader from './components/Loader/Loader';
 import Navbar from './components/Navbar/Navbar';
 import CustomCursor from './components/CustomCursor/CustomCursor';
 import Hero from './components/Hero/Hero';
 import About from './components/About/About';
-import Education from './components/Education/Education';
 import Projects from './components/Projects/Projects';
 import Skills from './components/Skills/Skills';
 import Toolkit from './components/Toolkit/Toolkit';
@@ -20,6 +20,8 @@ import Footer from './components/Footer/Footer';
 gsap.registerPlugin(ScrollTrigger);
 
 export default function App() {
+  const [isLoading, setIsLoading] = useState(true);
+
   useEffect(() => {
     // 1. Initialize Lenis smooth scroll
     const lenis = new Lenis({
@@ -47,6 +49,9 @@ export default function App() {
 
   return (
     <>
+      {/* Intro Preloader Screen */}
+      {isLoading && <Loader onFinish={() => setIsLoading(false)} />}
+
       {/* Premium grain noise overlay & background blobs */}
       <div className="noise-grain-shader" />
 
@@ -60,7 +65,6 @@ export default function App() {
       <main>
         <Hero />
         <About />
-        <Education />
         <Projects />
         <Skills />
         <Toolkit />
