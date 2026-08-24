@@ -202,19 +202,19 @@ export default function Hero() {
             </div>
           </h1>
 
-          <h3 ref={addToHeadingRefs} className="hero-subheading text-gradient" style={{ fontSize: 'clamp(1.4rem, 2.5vw + 0.8rem, 2.4rem)', fontWeight: 700, margin: '14px 0 20px 0', letterSpacing: '-0.5px' }}>
-            I BUILD DIGITAL EXPERIENCES.
+          <h3 ref={addToHeadingRefs} className="hero-subheading text-gradient" style={{ fontSize: 'clamp(1.3rem, 2.3vw + 0.7rem, 2.2rem)', fontWeight: 700, margin: '14px 0 20px 0', letterSpacing: '-0.5px' }}>
+            ASPIRING AI ENGINEER · MACHINE LEARNING · GENERATIVE AI · RAG
           </h3>
 
           <div ref={descRef} className="hero-description" style={{ marginTop: '16px' }}>
             <p style={{ fontSize: '1.15rem', color: '#FFEFE6', marginBottom: '8px' }}>
-              I&apos;m a developer focused on <strong style={{ color: '#FFFFFF' }}>web development, AI, and digital products</strong>.
+              B.E. Computer Science Engineering student (<strong style={{ color: '#FE9B08' }}>CGPA 8.5</strong>) at Hindusthan College of Engineering and Technology.
             </p>
             <p style={{ fontSize: '1.05rem', color: '#FFEFE6', opacity: 0.9, marginBottom: '16px' }}>
-              I turn ideas into modern, functional, and engaging experiences — from concept to code.
+              Building conversational AI chatbots with full RAG pipelines, predictive machine learning models, and real-world client web applications.
             </p>
             <p style={{ fontSize: '1.15rem', fontWeight: 700, color: '#FE9B08', letterSpacing: '1px' }}>
-              Build. Experiment. Evolve.
+              Concept → Code → Production-Oriented AI.
             </p>
           </div>
 

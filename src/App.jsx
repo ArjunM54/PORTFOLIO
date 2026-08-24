@@ -12,7 +12,6 @@ import About from './components/About/About';
 import Projects from './components/Projects/Projects';
 import Skills from './components/Skills/Skills';
 import Toolkit from './components/Toolkit/Toolkit';
-import Journey from './components/Journey/Journey';
 import Resume from './components/Resume/Resume';
 import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
@@ -68,7 +67,6 @@ export default function App() {
         <Projects />
         <Skills />
         <Toolkit />
-        <Journey />
         <Resume />
         <Contact />
       </main>

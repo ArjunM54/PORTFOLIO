@@ -12,6 +12,8 @@ export default function Contact() {
 
   const btnRef = useMagnetic(0.35);
 
+  const [isSending, setIsSending] = useState(false);
+
   const handleFocus = (field) => {
     setFocusStates((prev) => ({ ...prev, [field]: true }));
   };
@@ -26,7 +28,7 @@ export default function Contact() {
     if (errorMsg) setErrorMsg('');
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
       setErrorMsg('Please fill in all required fields (Full Name, Email, and Message).');
@@ -34,22 +36,55 @@ export default function Contact() {
     }
 
     setErrorMsg('');
+    setIsSending(true);
 
-    // Wrap submission reveal in GSAP transitions
-    gsap.to('.contact-form-content', {
-      opacity: 0,
-      y: -20,
-      duration: 0.45,
-      onComplete: () => {
-        setIsSubmitted(true);
-        setTimeout(() => {
-          gsap.fromTo('.success-banner-overlay',
-            { opacity: 0, scale: 0.92, y: 20 },
-            { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: 'back.out(1.5)' }
-          );
-        }, 20);
+    const recipientEmail = import.meta.env.VITE_CONTACT_EMAIL || 'arjunventures54@gmail.com';
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${recipientEmail}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject || `New Contact Form Message from ${formData.name}`,
+          message: formData.message,
+          _subject: `[Portfolio Contact] ${formData.subject || `Message from ${formData.name}`}`,
+          _template: 'table',
+          _captcha: 'false'
+        })
+      });
+
+      const data = await response.json();
+
+      if (response.ok && (data.success === 'true' || data.success === true)) {
+        // Wrap submission reveal in GSAP transitions
+        gsap.to('.contact-form-content', {
+          opacity: 0,
+          y: -20,
+          duration: 0.45,
+          onComplete: () => {
+            setIsSubmitted(true);
+            setTimeout(() => {
+              gsap.fromTo('.success-banner-overlay',
+                { opacity: 0, scale: 0.92, y: 20 },
+                { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: 'back.out(1.5)' }
+              );
+            }, 20);
+          }
+        });
+      } else {
+        setErrorMsg(data.message || 'Unable to send message at this time. Please try emailing directly.');
       }
-    });
+    } catch (error) {
+      console.error('Contact form submission error:', error);
+      setErrorMsg('Network error. Please check your internet connection or email directly to arjunventures54@gmail.com');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const socialLinks = [
@@ -234,11 +269,12 @@ export default function Contact() {
                 <button
                   ref={btnRef}
                   type="submit"
+                  disabled={isSending}
                   className="magnetic-btn magnetic-btn-solid"
-                  style={{ gap: '10px' }}
+                  style={{ gap: '10px', opacity: isSending ? 0.65 : 1, cursor: isSending ? 'wait' : 'pointer' }}
                 >
-                  SEND MESSAGE
-                  <Send size={15} />
+                  {isSending ? 'TRANSMITTING...' : 'SEND MESSAGE'}
+                  <Send size={15} className={isSending ? 'spin-anim' : ''} />
                 </button>
               </div>
             </form>

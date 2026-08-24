@@ -23,10 +23,10 @@ export default function About() {
   const counterRefs = useRef([]);
 
   const stats = [
-    { label: 'Projects Completed', value: 24 },
-    { label: 'Technologies Mastered', value: 15 },
-    { label: 'Years of Learning', value: 6 },
-    { label: 'Happy Clients', value: 12 },
+    { label: 'Projects Completed', value: 3 },
+    { label: 'Internship Roles', value: 3 },
+    { label: 'Academic CGPA', value: 8.5, isFloat: true },
+    { label: 'HSC & SSLC Score (%)', value: 80 },
   ];
 
   useGSAP(() => {
@@ -266,19 +266,19 @@ export default function About() {
                   </h2>
 
                   <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
-                    I&apos;m a Computer Science student and developer who enjoys turning ideas into real digital products.
+                    I&apos;m a <strong style={{ color: '#FE9B08' }}>B.E. Computer Science Engineering student (CGPA 8.5)</strong> at Hindusthan College of Engineering and Technology, Coimbatore (2024 – 2028), passionate about Artificial Intelligence, Machine Learning, and Web Development.
                   </p>
 
                   <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
-                    I build modern web applications, AI-powered solutions, and interactive digital experiences with a focus on clean design, useful technology, and smooth user experiences.
+                    Through hands-on internships at <strong style={{ color: '#FFFFFF' }}>CORIZO</strong> in Data Science, AI, and Web Development, I have built intelligent systems including <strong style={{ color: '#FE9B08' }}>Gima AI</strong> (a document Q&A chatbot using a full RAG pipeline), a <strong style={{ color: '#FE9B08' }}>Semiconductor Pass/Fail ML model</strong>, and production client websites.
                   </p>
 
                   <p style={{ fontSize: '15px', lineHeight: 1.7, marginBottom: '16px', color: '#FFEFE6' }}>
-                    I&apos;m constantly exploring new technologies, experimenting with ideas, and learning by building. From developing AI applications to creating websites and solving real-world problems, I enjoy taking an idea from <strong style={{ color: '#FE9B08' }}>concept → code → product</strong>.
+                    I bridge applied AI development with real-world website delivery — aiming to grow as an AI Engineer building production-oriented, intelligent software systems from <strong style={{ color: '#FE9B08' }}>concept → code → deployment</strong>.
                   </p>
 
                   <p style={{ fontSize: '15px', lineHeight: 1.7, marginTop: '20px', color: '#FFEFE6', fontStyle: 'italic' }}>
-                    For me, development isn&apos;t just about writing code — it&apos;s about <strong style={{ color: '#FFFFFF' }}>building something that matters.</strong>
+                    &ldquo;Combining applied AI development with real-world client website delivery.&rdquo;
                   </p>
                 </div>
 
@@ -335,7 +335,7 @@ export default function About() {
                       </div>
                       <div>
                         <h3 className="text-gradient" style={{ fontSize: 'clamp(1.15rem, 2.2vw, 1.5rem)', fontWeight: 700, margin: 0, whiteSpace: 'nowrap' }}>ARJUN M</h3>
-                        <p style={{ fontSize: '12.5px', color: '#FFEFE6', margin: 0, marginTop: '2px', opacity: 0.9 }}>BE Computer Science Student & AI Engineer</p>
+                        <p style={{ fontSize: '12.5px', color: '#FFEFE6', margin: 0, marginTop: '2px', opacity: 0.9 }}>B.E. CSE (CGPA 8.5) & Aspiring AI Engineer</p>
                       </div>
                     </div>
                     <span className="tag-pill" style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '6px 12px', flexShrink: 0 }}>
@@ -347,24 +347,24 @@ export default function About() {
                   <div className="about-details-grid" style={{ marginTop: '24px' }}>
                     <div className="about-detail-item">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Globe size={14} style={{ color: '#FE9B08' }} /> Location
+                        <Globe size={14} style={{ color: '#FE9B08' }} /> Education
                       </div>
-                      <div style={{ fontSize: '14.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>India</div>
+                      <div style={{ fontSize: '13.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>B.E. CSE (2024 - 2028)</div>
                     </div>
 
                     <div className="about-detail-item">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Cpu size={14} style={{ color: '#FE9B08' }} /> Focus
+                        <Cpu size={14} style={{ color: '#FE9B08' }} /> Focus Area
                       </div>
-                      <div style={{ fontSize: '14.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>AI & Machine Learning</div>
+                      <div style={{ fontSize: '13.5px', fontWeight: 600, color: '#FFFFFF', marginTop: '6px' }}>AI, ML & RAG Pipelines</div>
                     </div>
 
                     <div className="about-detail-item about-detail-full">
                       <div style={{ fontSize: '12px', color: '#FFEFE6', opacity: 0.85, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Code2 size={14} style={{ color: '#FE9B08' }} /> Core Stack
+                        <Code2 size={14} style={{ color: '#FE9B08' }} /> Core Technologies
                       </div>
                       <div style={{ fontSize: '13.5px', fontWeight: 500, color: '#FFFFFF', marginTop: '6px', lineHeight: 1.5 }}>
-                        Python • React • Machine Learning • Web Development • Data Systems
+                        Python • Machine Learning • Generative AI & RAG • Streamlit • React • JavaScript • C / Java
                       </div>
                     </div>
                   </div>

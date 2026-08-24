@@ -1,42 +1,36 @@
+import gimaAiImg from '../assets/gima_ai.jpg';
+import semiconductorMlImg from '../assets/semiconductor_ml.jpg';
+import happyPackersImg from '../assets/happy_packers.jpg';
+
 export const projectsData = [
   {
     id: 1,
-    title: "AETHERIS ENGINE",
-    category: "AI",
-    description: "Neural synthesis system mapping autonomous reasoning agents into real-time transactional workflows.",
-    tags: ["React", "Python", "FastAPI", "OpenAI API", "GSAP"],
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop",
-    github: "https://github.com",
-    live: "https://aetheris.ai"
+    title: "GIMA AI — AI CHATBOT",
+    category: "Generative AI / RAG",
+    description: "Conversational AI chatbot supporting document-based question answering with a full RAG pipeline (PDF ingestion, text chunking, vector embeddings, similarity search, and LLM response generation).",
+    tags: ["Python", "Streamlit", "Generative AI", "RAG", "LLMs"],
+    image: gimaAiImg,
+    github: "https://github.com/ArjunM54/Ai_Assistant",
+    live: "https://gimaai.streamlit.app/"
   },
   {
     id: 2,
-    title: "NEXUS PAYMENTS",
-    category: "Full Stack",
-    description: "Decentralized payment router using cryptographic ledger ledgers for multi-tenant microtransactions.",
-    tags: ["Node.js", "Express", "PostgreSQL", "React", "Docker"],
-    image: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=800&auto=format&fit=crop",
-    github: "https://github.com",
-    live: "https://nexus.net"
+    title: "SEMICONDUCTOR PASS/FAIL PREDICTION",
+    category: "Machine Learning",
+    description: "Machine learning model predicting semiconductor manufacturing pass/fail outcomes from sensor telemetry data. Performed data preprocessing, feature engineering, and model evaluation.",
+    tags: ["Python", "Machine Learning", "Data Analysis", "Scikit-Learn", "Pandas"],
+    image: semiconductorMlImg,
+    github: "https://github.com/ArjunM54/Semiconductor-ML",
+    live: "https://colab.research.google.com/drive/1PA2JfQiD1lKNUfREd5ZKiAVBtQrdRn0h?usp=sharing"
   },
   {
     id: 3,
-    title: "CHRONOS METRICS",
+    title: "HAPPY PACKERS & MOVERS",
     category: "Web Development",
-    description: "Instrumentation framework compiling telemetry data into high-performance visual timelines.",
-    tags: ["React", "TypeScript", "D3.js", "Framer Motion"],
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop",
-    github: "https://github.com",
-    live: "https://chronos.io"
-  },
-  {
-    id: 4,
-    title: "HELIOS CONTROL",
-    category: "Automation",
-    description: "IoT micro-scheduler parsing local automation scripts and orchestrating hardware panels.",
-    tags: ["C", "Python", "MQTT", "Docker", "SQL"],
-    image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?q=80&w=800&auto=format&fit=crop",
-    github: "https://github.com",
-    live: "https://helios.systems"
+    description: "Professional business website built for a real-world client based on specific requirements, featuring a clean, responsive UI and high-conversion client communication flow.",
+    tags: ["React", "JavaScript", "HTML/CSS", "Web Development", "GitHub"],
+    image: happyPackersImg,
+    github: "https://github.com/ArjunM54/Happy-packers-movers",
+    live: "https://happypackersandmoversandlogistics.netlify.app/"
   }
 ];
